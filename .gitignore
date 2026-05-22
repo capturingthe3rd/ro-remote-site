@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor scratch
+*.swp
+*.lock
+
+# Stale git directories left over from sandbox re-inits
+.git.old.*
